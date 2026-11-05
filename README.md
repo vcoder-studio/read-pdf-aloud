@@ -4,7 +4,7 @@ Read PDF Aloud is a free browser extension that reads PDF files out loud and hig
 
 - **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/read-pdf-aloud-pdf-text-t/dpombnoddjohiickoanmelbkcdlemaca?utm_source=github)
 - **Website and FAQ:** https://vcoder-studio.github.io/read-pdf-aloud/
-- **Free vs PRO:** free for the first 4 pages of any PDF; PRO ($9.99 one-time) reads documents up to 100 pages.
+- **Free vs PRO:** 14-day free trial with full access, then the first 4 pages of any PDF stay free; PRO ($9.99 one-time) reads the whole document, 100 pages at a time.
 - **Privacy:** your PDF is processed in your browser and never uploaded. [Privacy policy](https://vcoder-studio.github.io/read-pdf-aloud/privacy.html)
 
 Contact: client.care@tutamail.com
