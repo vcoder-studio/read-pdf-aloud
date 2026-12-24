@@ -125,3 +125,21 @@ details p { margin: 8px 0 0; }
   html { scroll-behavior: auto; }
   .s { transition: none; }
 }
+
+.post-hero { padding: 44px 0 48px; }
+.post-hero .wrap > * { max-width: 860px; }
+.post-hero h1 { font-size: clamp(30px, 4vw, 42px); }
+.eyebrow a { color: inherit; }
+.post { margin-top: 36px; }
+.post h2 { margin: 40px 0 12px; font-size: clamp(22px, 2.6vw, 27px); }
+.post p, .post li { color: var(--text); }
+.post table { min-width: 0; }
+@media (max-width: 620px) { .post table { display: block; overflow-x: auto; } }
+.post tbody tr:first-child { background: none; }
+.post kbd { font: 600 14px/1 ui-monospace, Consolas, monospace; background: #fff; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 3px 7px; white-space: nowrap; }
+.post-cta { margin: 36px 0; }
+.post-cta p { color: var(--ink-muted); font-size: 16px; }
+.post-cta .cta-title { color: var(--ink-text); font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.post-list { list-style: none; padding: 0; max-width: 860px; }
+.post-list li { padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 19px; font-weight: 600; }
+.post-list time { display: block; font-size: 14px; font-weight: 400; color: var(--muted); }
