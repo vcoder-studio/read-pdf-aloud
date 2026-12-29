@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edge Read aloud keeps loading on a PDF: fixes to try</title>
+  <meta name="description" content="Edge read aloud PDF not working and the spinner never stops? Six fixes in order, from a ten-second test to clearing cached files, and how to tell each worked.">
+  <link rel="canonical" href="https://vcoder-studio.github.io/read-pdf-aloud/blog/edge-read-aloud-pdf-not-working/">
+  <link rel="icon" href="../../favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <meta name="theme-color" content="#0b0f19">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Edge Read aloud keeps loading on a PDF: fixes to try">
+  <meta property="og:description" content="Edge read aloud PDF not working and the spinner never stops? Six fixes in order, from a ten-second test to clearing cached files, and how to tell each worked.">
+  <meta property="og:url" content="https://vcoder-studio.github.io/read-pdf-aloud/blog/edge-read-aloud-pdf-not-working/">
+  <meta property="og:image" content="https://vcoder-studio.github.io/read-pdf-aloud/icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Edge Read aloud keeps loading on a PDF: fixes to try, quickest first",
+  "description": "Edge read aloud PDF not working and the spinner never stops? Six fixes in order, from a ten-second test to clearing cached files, and how to tell each worked.",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://vcoder-studio.github.io/read-pdf-aloud/blog/edge-read-aloud-pdf-not-working/",
+  "image": "https://vcoder-studio.github.io/read-pdf-aloud/icon.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Vcoder Studio",
+    "url": "https://vcoder-studio.github.io/read-pdf-aloud/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Vcoder Studio",
+    "url": "https://vcoder-studio.github.io/read-pdf-aloud/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="../../"><img src="../../icon.png" alt="" width="30" height="30"> Read PDF Aloud</a>
+      <nav>
+        <a href="../../#how">How it works</a>
+        <a href="../../#faq">FAQ</a>
+        <a href="../../blog/">Blog</a>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/read-pdf-aloud-pdf-text-t/dpombnoddjohiickoanmelbkcdlemaca?utm_source=blog&amp;utm_medium=edge-read-aloud-pdf-not-working">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero post-hero">
+      <div class="wrap">
+        <p class="eyebrow"><a href="../">Blog</a> · <time datetime="2026-12-29">December 29, 2026</time></p>
+        <h1>Edge Read aloud keeps loading on a PDF: fixes to try, quickest first</h1>
+        <p class="lead">If Edge read aloud is not working on a PDF and just keeps loading, first check that the page has real text, then restart Edge, then change the voice. The fixes below come from users on Microsoft's forum, not from Microsoft, and they do not help everyone.</p>
+      </div>
+    </section>
+
+    <article class="wrap prose post">
+      <p>One thing before the list: Microsoft does not publish a fix for this exact problem. What follows is what people report on <a href="https://learn.microsoft.com/en-us/answers/questions/1645039/microsoft-edge-read-aloud-not-working-to-read-pdfs">Microsoft's own forum</a>, where one user says Read aloud keeps loading on every PDF while web pages read fine in the same browser. The steps are ordered from the quickest to the most drastic. Stop as soon as one works.</p>
+
+      <ol>
+        <li>
+          <h2>Is there any text to read?</h2>
+          <p>Try to select one sentence with the mouse, or search for a word you can see on the page. If neither works, the page is a picture with no text inside, and no read aloud tool can read it, so the other steps will not help.</p>
+          <p><strong>How you know it worked:</strong> the sentence highlights when you drag over it. If it does, the file is fine and the problem is in Edge. If it does not, see <a href="../why-wont-my-pdf-read-aloud/">why a PDF will not read aloud</a>.</p>
+        </li>
+        <li>
+          <h2>Are you starting it the supported way?</h2>
+          <p>Read aloud works in Edge's <a href="https://learn.microsoft.com/en-us/deployedge/microsoft-edge-pdf">built-in PDF reader</a>. Open the PDF in Edge and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd> (<kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd> on a Mac). The same shortcut stops it, as listed in <a href="https://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge">Microsoft's shortcut list</a>.</p>
+          <p><strong>How you know it worked:</strong> the Read aloud bar appears and the first sentence is spoken within a few seconds. A bar that stays on a spinner means go to the next step.</p>
+        </li>
+        <li>
+          <h2>Did you update and restart Edge?</h2>
+          <p>Users on the forum report this as the first thing to try. Update Edge to the latest version, then close every Edge window and open the PDF again. A restart means closing the whole browser, not only the tab.</p>
+          <p><strong>How you know it worked:</strong> the same PDF now starts reading. If it still spins, keep going.</p>
+        </li>
+        <li>
+          <h2>Is the voice the problem?</h2>
+          <p>The Read aloud bar has voice options that change the voice and the speed, described on <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1">Microsoft's Immersive Reader page</a>. People on the forum say picking a voice without "Online" in its name helped them. This is a user report, not something Microsoft states.</p>
+          <p><strong>How you know it worked:</strong> after you pick a different voice, the spinner is replaced by speech.</p>
+        </li>
+        <li>
+          <h2>Does it work in an InPrivate window?</h2>
+          <p>Open a new InPrivate window, open the same PDF there and press the shortcut again. This is only a test, not a fix. If reading works there, something stored in your normal Edge profile is getting in the way, and the next step targets it.</p>
+          <p><strong>How you know it worked:</strong> speech starts in InPrivate but not in the normal window.</p>
+        </li>
+        <li>
+          <h2>Should you clear cached files?</h2>
+          <p>This is the most drastic step on the list, and the one to try last. Users on the forum report that clearing cached files helped them. Clear only the cached files and leave everything else untouched, so you do not lose more than you need to.</p>
+          <p><strong>How you know it worked:</strong> reopen the PDF and press the shortcut. If it still hangs, the forum has no further fix, and the reports say none of these steps helped everyone.</p>
+        </li>
+      </ol>
+
+      <h2>What if Edge still will not read it?</h2>
+      <p>Then try reading the file somewhere other than Edge's built-in reader. It is a workaround, not a diagnosis.</p>
+      <div class="cta post-cta">
+        <img src="../../icon.png" alt="" width="56" height="56">
+        <div>
+          <p class="cta-title">Listen to your PDF in Chrome</p>
+          <p>Drop in a file, press Play and follow the highlighted sentence. Full access for 14 days, then the first 4 pages of any PDF stay free. No sign-up.</p>
+        </div>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/read-pdf-aloud-pdf-text-t/dpombnoddjohiickoanmelbkcdlemaca?utm_source=blog&amp;utm_medium=edge-read-aloud-pdf-not-working">Add to Chrome</a>
+      </div>
+      <p>Be clear about the limits. Read PDF Aloud is a Chrome extension for computers, so it needs Chrome. It does not read a PDF that is already open in a browser tab: you drop the file into its reader, then press Play. A scan with no text gives you an error there too. And it speaks with the voices already on your computer, so if those are the problem, switching readers will not change much.</p>
+
+      <h2>Quick answers</h2>
+      <h3>Does Read aloud work on PDFs in Edge at all?</h3>
+      <p>Yes. Microsoft lists Read aloud as working in Edge's built-in PDF reader. The problem on this page is the cases where it hangs.</p>
+      <h3>Why do web pages read fine but PDFs spin?</h3>
+      <p>Nobody on the forum thread gives a confirmed reason. It is reported as a pattern: web pages work, PDFs keep loading. If you find the cause in your case, the steps above are the places to look.</p>
+
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="../adobe-read-out-loud-not-working/">Adobe Read Out Loud not working: what to check, in order</a></li>
+        <li><a href="../why-wont-my-pdf-read-aloud/">Why won't my PDF read aloud? Five causes and the fix for each</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>Read PDF Aloud · Vcoder Studio</span>
+      <a href="../../blog/">Blog</a>
+      <a href="../../privacy.html">Privacy policy</a>
+      <a href="mailto:client.care@tutamail.com?subject=Read%20PDF%20Aloud">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
